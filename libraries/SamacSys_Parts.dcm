@@ -1,0 +1,21 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP NE555DR
+D Single Precision Timer
+K
+F http://www.ti.com/lit/ds/symlink/ne555.pdf
+$ENDCMP
+#
+$CMP 599-1T10-247F
+D Multi-Color LEDs SMD 0805 Bi-Color Red/Green
+K
+F https://www.mouser.tw/datasheet/2/109/Dialight_datasheet_599_Bi_Color_0805-3554952.pdf
+$ENDCMP
+#
+$CMP IRLML0040TRPBF
+D INFINEON - IRLML0040TRPBF - MOSFET & DIODE,N CH,40V,3.6A,SOT23
+K
+F https://www.infineon.com/dgdl/irlml0040pbf.pdf?fileId=5546d462533600a401535664894825e4
+$ENDCMP
+#
+#End Doc Library

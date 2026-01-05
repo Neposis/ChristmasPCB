@@ -1,0 +1,12 @@
+jlcpcb/*
+Exports/*
+3D Files/*
+fp-info-cache
+*.kicad_dru
+*.zip
+\#auto_saved_files\#
+*.lck
+*.kicad_sch-bak
+/production
+*.kicad_prl
+*.html
